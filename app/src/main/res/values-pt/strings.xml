@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Church Koncho AI</string>
+
+    <string name="login">Entrar</string>
+    <string name="signup">Cadastrar</string>
+    <string name="email_hint">Endereço de email</string>
+    <string name="password_hint">Senha</string>
+    <string name="confirm_password_hint">Confirmar senha</string>
+    <string name="username_hint">Nome de usuário</string>
+    <string name="login_subtitle">Bem-vindo de volta ao seu companheiro espiritual</string>
+    <string name="signup_subtitle">Comece sua jornada espiritual</string>
+    <string name="create_account">Criar Conta</string>
+    <string name="no_account">Não tem uma conta?</string>
+    <string name="has_account">Já tem uma conta?</string>
+
+    <string name="ai_chat">Chat com IA</string>
+    <string name="ai_chat_desc">Converse com IA sobre fé, escrituras e teologia</string>
+    <string name="bible">Bíblia Sagrada</string>
+    <string name="bible_desc">Leia e pesquise nas Escrituras Sagradas</string>
+    <string name="story">História da Cruz</string>
+    <string name="story_desc">Vivencie a jornada da fé</string>
+    <string name="coptic">Teologia Copta</string>
+    <string name="coptic_desc">Explore a fé e herança copta</string>
+    <string name="settings">Configurações</string>
+    <string name="new_chat">Novo Chat</string>
+
+    <string name="back">Voltar</string>
+    <string name="send">Enviar</string>
+    <string name="type_message">Digite sua mensagem…</string>
+    <string name="chat_empty">Inicie uma conversa com a IA</string>
+    <string name="chat_hint">Pergunte sobre fé, escrituras ou teologia</string>
+    <string name="typing">Digitando…</string>
+
+    <string name="good_morning">Bom Dia</string>
+    <string name="good_afternoon">Boa Tarde</string>
+    <string name="good_evening">Boa Noite</string>
+    <string name="welcome_user">Bem-vindo, %1$s</string>
+
+    <string name="theme">Tema</string>
+    <string name="language">Idioma</string>
+    <string name="system_default">Padrão do Sistema</string>
+    <string name="dark">Escuro</string>
+    <string name="light">Claro</string>
+    <string name="save_settings">Salvar Configurações</string>
+    <string name="logout">Sair</string>
+    <string name="settings_saved">Configurações salvas</string>
+    <string name="settings_saved_local">Salvo localmente</string>
+
+    <string name="search_bible_hint">Pesquisar na Bíblia…</string>
+    <string name="search">Pesquisar</string>
+    <string name="books_of_bible">Livros da Bíblia</string>
+    <string name="chapter_label">Capítulo %1$d</string>
+    <string name="search_results">Resultados da Pesquisa</string>
+    <string name="no_results">Nenhum resultado encontrado para: %1$s</string>
+    <string name="previous_chapter">Capítulo anterior</string>
+    <string name="next_chapter">Próximo capítulo</string>
+
+    <string name="skip">Pular</string>
+    <string name="finish">Finalizar</string>
+    <string name="scene_counter">%1$d / %2$d</string>
+
+    <string name="story_scene_1_title">O Filho Pródigo</string>
+    <string name="story_scene_1_text">Um filho pede sua herança antes da hora e deixa casa, desperdiçando tudo em vida selvagem. Quando uma fome severa atinge, ele se encontra destituído, alimentando porcos e desejando comer sua comida.</string>
+    <string name="story_scene_2_title">O Retorno Desesperado</string>
+    <string name="story_scene_2_text">Ele volta a si e decide voltar para casa, ensaiando um discurso: \"Pai, eu pequei contra o céu e contra você. Não sou mais digno de ser chamado seu filho; trate-me como um de seus servos assalariados.\"</string>
+    <string name="story_scene_3_title">O Abraço do Pai</string>
+    <string name="story_scene_3_text">Ainda de longe, o pai o vê e se enche de compaixão. Ele corre até o filho, o abraça e o beija. O filho começa seu discurso ensaiado, mas o pai o interrompe.</string>
+    <string name="story_scene_4_title">A Celebração</string>
+    <string name="story_scene_4_text">O pai ordena a seus servos: \"Trouxeram a melhor roupa e vistam-no. Coloquem um anelo em seu dedo e sandálias em seus pés. Trazam o bezerro gordo e vamos fazer uma festa!\"</string>
+    <string name="story_scene_5_title">O Irmão Mais Velho</string>
+    <string name="story_scene_5_text">O irmão mais velho retorna do campo e ouve a celebração. Quando aprende que seu irmão mais novo voltou, ele fica com raiva e se recusa a entrar.</string>
+    <string name="story_scene_6_title">A Súplica do Pai</string>
+    <string name="story_scene_6_text">O pai sai e suplica ao filho mais velho: \"Meu filho, você está sempre comigo, e tudo o que tenho é seu. Mas tivemos que celebrar e nos alegrar, porque este seu irmão estava morto e está vivo novamente.\"</string>
+
+    <string name="error_email_empty">Por favor, insira seu email</string>
+    <string name="error_password_empty">Por favor, insira sua senha</string>
+    <string name="error_email_invalid">Por favor, insira um email válido</string>
+    <string name="error_network">Erro de rede. Verifique sua conexão.</string>
+    <string name="error_login_failed">Falha no login. Tente novamente.</string>
+    <string name="error_invalid_credentials">Email ou senha inválidos</string>
+    <string name="error_username_empty">Por favor, insira um nome de usuário</string>
+    <string name="error_username_short">Nome de usuário deve ter pelo menos 3 caracteres</string>
+    <string name="error_password_short">A senha deve ter pelo menos 6 caracteres</string>
+    <string name="error_password_mismatch">As senhas não coincidem</string>
+    <string name="error_signup_failed">Falha no cadastro. Tente novamente.</string>
+    <string name="error_account_exists">Já existe uma conta com este email</string>
+    <string name="error_chat_failed">Desculpe, ocorreu um erro. Tente novamente.</string>
+    <string name="error_bible_load">Falha ao carregar livros da Bíblia</string>
+    <string name="error_book_load">Falha ao carregar o livro</string>
+    <string name="error_search">Falha na pesquisa. Tente novamente.</string>
+
+    <string name="coptic_full_content">A Igreja Ortodoxa Copta\n\nA Igreja Ortodoxa Copta é uma das mais antigas igrejas cristãs do mundo, fundada por São Marcos Evangelista em Alexandria, Egito, por volta de 42 d.C.\n\nNossa Fé e Herança\n\nA Igreja Copta preserva a fé apostólica transmitida ao longo dos séculos. Nossa liturgia, a Liturgia de São Basílio, é uma das mais antigas liturgias cristãs ainda em uso hoje.\n\nO Calendário Copta\n\nO calendário copta segue o antigo calendário egípcio com 13 meses. O ano copta atualmente conta a partir da era de Diocleciano (284 d.C.), tornando o ano 1741 em 2025 d.C.\n\nSantas Festas e Estações\n\nA Igreja Copta celebra 7 grandes festas e 7 menores ao longo do ano:\n\nGrandes Festas:\n• O Natal - 7 de janeiro\n• A Epifania - 19 de janeiro\n• A Entrada no Templo - 2 de fevereiro\n• Domingo de Ramos - Antes da Páscoa\n• Ressurreição - Data variável\n• Ascensão - 40 dias após a Páscoa\n• Pentecostes - 50 dias após a Páscoa\n\nA Sagrada Liturgia\n\nA Liturgia Copta é um belo tecido de oração, hinos e incenso que tem sido oferecido por quase dois milênios. A liturgia inclui leituras da Bíblia, epístolas paulinas, epístolas católicas e Atos dos Apóstolos.\n\nHinos Coptos (Taneeh)\n\nOs hinos coptos estão entre os mais antigos hinos cristãos sobreviventes, preservando melodias e estruturas dos primeiros séculos do cristianismo. São entoados em uma combinação de copta, grego, árabe e inglês.\n\nMonasticismo\n\nSanto Antônio, o Grande, um santo copta, é considerado o pai do monasticismo cristão. Os Padres do Deserto estabeleceram mosteiros no deserto egípcio que continuam a prosperar hoje, incluindo o Mosteiro de São Macário e o Mosteiro de Santo Antônio.</string>
+
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_chat">Excluir Chat</string>
+    <string name="delete_chat_confirm">Excluir \"%1$s\"?</string>
+    <string name="chat_deleted">Chat excluído</string>
+    <string name="delete_failed">Falha ao excluir</string>
+    <string name="chat_history">Histórico de Chats</string>
+</resources>

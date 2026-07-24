@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كنيسة كونشو</string>
+
+    <string name="login">تسجيل الدخول</string>
+    <string name="signup">إنشاء حساب</string>
+    <string name="email_hint">البريد الإلكتروني</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="confirm_password_hint">تأكيد كلمة المرور</string>
+    <string name="username_hint">اسم المستخدم</string>
+    <string name="login_subtitle">مرحبًا بعودتك إلى رفيقك الروحي</string>
+    <string name="signup_subtitle">ابدأ رحلتك الروحية</string>
+    <string name="create_account">إنشاء حساب</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="has_account">لديك حساب بالفعل؟</string>
+
+    <string name="ai_chat">محادثة الذكاء الاصطناعي</string>
+    <string name="ai_chat_desc">تحدث مع الذكاء الاصطناعي عن الإيمان والكتاب المقدس</string>
+    <string name="bible">الكتاب المقدس</string>
+    <string name="bible_desc">اقرأ وابحث في الكتب المقدسة</string>
+    <string name="story">قصة الصليب</string>
+    <string name="story_desc">استكشف رحلة الإيمان</string>
+    <string name="coptic">اللاهوت القبطي</string>
+    <string name="coptic_desc">استكشف الإيمان والتراث القبطي</string>
+    <string name="settings">الإعدادات</string>
+    <string name="new_chat">محادثة جديدة</string>
+
+    <string name="back">رجوع</string>
+    <string name="send">إرسال</string>
+    <string name="type_message">اكتب رسالتك…</string>
+    <string name="chat_empty">ابدأ محادثة مع الذكاء الاصطناعي</string>
+    <string name="chat_hint">اسأل عن الإيمان أو الكتاب المقدس أو اللاهوت</string>
+    <string name="typing">يكتب…</string>
+
+    <string name="good_morning">صباح الخير</string>
+    <string name="good_afternoon">مساء الخير</string>
+    <string name="good_evening">مساء الخير</string>
+    <string name="welcome_user">مرحبًا، %1$s</string>
+
+    <string name="theme">المظهر</string>
+    <string name="language">اللغة</string>
+    <string name="system_default">النظام الافتراضي</string>
+    <string name="dark">داكن</string>
+    <string name="light">فاتح</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="settings_saved">تم حفظ الإعدادات</string>
+    <string name="settings_saved_local">تم الحفظ محليًا</string>
+
+    <string name="search_bible_hint">بحث في الكتاب المقدس…</string>
+    <string name="search">بحث</string>
+    <string name="books_of_bible">كتب الكتاب المقدس</string>
+    <string name="chapter_label">الفصل %1$d</string>
+    <string name="search_results">نتائج البحث</string>
+    <string name="no_results">لم يتم العثور على نتائج لـ: %1$s</string>
+    <string name="previous_chapter">الفصل السابق</string>
+    <string name="next_chapter">الفصل التالي</string>
+
+    <string name="skip">تخطي</string>
+    <string name="finish">إنهاء</string>
+    <string name="scene_counter">%1$d / %2$d</string>
+
+    <string name="story_scene_1_title">الابن الضال</string>
+    <string name="story_scene_1_text">طلب الابن ميراثه مبكرًا وغادر المنزل، ضائعًا كل شيء في حياة برية. عندما ضربت مجاعة شديدة، وجد نفسه فقيرًا، يرعى الخنازير ويتمنى أن يأكل طعامها.</string>
+    <string name="story_scene_2_title">العودة اليائسة</string>
+    <string name="story_scene_2_text">أدرك خطأه وقرر العودة إلى المنزل، محاكيًا خطابًا: \"أبي، لقد أخطأت ضد السماء وضدك. لستُ جديرًا بأن أُسمّى ابنك؛ عاملني كأحد أجيريك.\"</string>
+    <string name="story_scene_3_title">احتضان الأب</string>
+    <string name="story_scene_3_text">بينما كان لا يزال بعيدًا، رآه الأب وامتلأ بالرحمة. ركض إلى ابنه واحتضنه وقبّله. بدأ الابن خطابه المُ rehearsaled، لكن الأب قاطعه.</string>
+    <string name="story_scene_4_title">الاحتفال</string>
+    <string name="story_scene_4_text">أمر الأب خدمه: \"أحضروا أجمل رداء وارتدوه. ضعوا خاتمًا في إصبعه وحذاء في قدميه. أحضر العجل السمين ولنحتفل!\"</string>
+    <string name="story_scene_5_title">الأخ الأكبر</string>
+    <string name="story_scene_5_text">عاد الأخ الأكبر من الحقل وسمع الاحتفال. عندما تعلم أن أخاه الأصغر عاد، غضب ورفض أن يدخل.</string>
+    <string name="story_scene_6_title">التوسل الأبوي</string>
+    <string name="story_scene_6_text">خرج الأب وتوسل إلى الابن الأكبر: \"ابني، أنت دائمًا معي، وكل ما لي هو لك. لكن كان علينا أن نحتفل ونسعد، لأن هذا الأخ لك كان ميتًا وأصبح حيًا.\"</string>
+
+    <string name="error_email_empty">يرجى إدخال بريدك الإلكتروني</string>
+    <string name="error_password_empty">يرجى إدخال كلمة المرور</string>
+    <string name="error_email_invalid">يرجى إدخال بريد إلكتروني صالح</string>
+    <string name="error_network">خطأ في الشبكة. يرجى التحقق من اتصالك.</string>
+    <string name="error_login_failed">فشل تسجيل الدخول. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+    <string name="error_username_empty">يرجى إدخال اسم المستخدم</string>
+    <string name="error_username_short">يجب أن يكون اسم المستخدم 3 أحرف على الأقل</string>
+    <string name="error_password_short">يجب أن تكون كلمة المرور 6 أحرف على الأقل</string>
+    <string name="error_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="error_signup_failed">فشل التسجيل. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_account_exists">يوجد حساب بالفعل بهذا البريد الإلكتروني</string>
+    <string name="error_chat_failed">عذرًا، حدث خطأ. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_bible_load">فشل تحميل كتب الكتاب المقدس</string>
+    <string name="error_book_load">فشل تحميل الكتاب</string>
+    <string name="error_search">فشل البحث. يرجى المحاولة مرة أخرى.</string>
+
+    <string name="coptic_full_content">الكنيسة القبطية الأرثوذكسية\n\nالكنيسة القبطية الأرثوذكسية هي واحدة من أقدم الكنائس المسيحية في العالم، أسسها القديس مرقس الإنجيلي في الإسكندرية، مصر حوالي 42 ميلادي.\n\nإيماننا وتراثنا\n\nتحافظ الكنيسة القبطية على الإيمان الرسولي المنقول عبر العصور. شعائرنا،urgy of Saint Basil، هي واحدة من أقدم الشعائر المسيحية المستخدمة حتى اليوم.\n\nالتقويم القبطي\n\nيتبع التقويم القبطي التقويم المصري القديم بـ 13 شهرًا. السنة القبطية تحسب حاليًا من عهد ديوكلسيان (284 ميلادي)، مما يجعل السنة 1741 في 2025 ميلادي.\n\nالعياد والمواسم المقدسة\n\nتحتفل الكنيسة القبطية بـ 7 عياد كبرى و7 عياد صغرى على مدار السنة:\n\nالعياد الكبرى:\n• الميلاد (عيد الميلاد) - 7 يناير\n• الغطاس (الظهور الإلهي) - 19 يناير\n• دخول السيد المسيح الهيكل - 2 فبراير\n• أحد السعف - قبل عيد القيامة\n• القيامة - تاريخ متغير\n• الصعود - 40 يومًا بعد عيد القيامة\n• العنصرة - 50 يومًا بعد عيد القيامة\n\nالإلهية المقدسة\n\nالإلهية القبطية هي نسيج جميل من الصلاة والترانيم والبخور التي قدِّمت منذ ما يقرب من ألفي عام. تتضمن الإلهية قراءات من الكتاب المقدس ورسائل بولس والرسائل الكاثوليكية وأعمال الرسل.\n\nالترانيم القبطية (طَنيح)\n\nالترانيم القبوتية هي من أقدم الترانيم المسيحية الباقية، تحافظ على ألحان وهيكل من القرون المبكرة للمسيحية. تُقال بمزيجة من القبطية واليونانية والعربية والإنجليزية.\n\nالرهبنة\n\nالقديس أنطونيوس الكبير، القديس القبطي، يُعتبر أب الرهبنة المسيحية. أسّس آباء الصحراء أديرة في الصحراء المصرية لا تزال تزدهر اليوم، بما في ذلك دير القديس مقاريوس ودير القديس أنطونيوس.</string>
+
+    <string name="cancel">إلغاء</string>
+    <string name="ok">موافق</string>
+    <string name="delete">حذف</string>
+    <string name="delete_chat">حذف المحادثة</string>
+    <string name="delete_chat_confirm">حذف \"%1$s\"؟</string>
+    <string name="chat_deleted">تم حذف المحادثة</string>
+    <string name="delete_failed">فشل الحذف</string>
+    <string name="chat_history">سجل المحادثات</string>
+</resources>

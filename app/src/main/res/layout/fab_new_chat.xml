@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.floatingactionbutton.FloatingActionButton
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fab_new_chat"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom|end"
+    android:layout_margin="20dp"
+    android:src="@drawable/ic_new_chat"
+    android:contentDescription="@string/new_chat"
+    app:backgroundTint="@color/accent_gold"
+    app:tint="@color/bg_primary"
+    app:fabSize="normal"
+    app:elevation="8dp"
+    app:borderWidth="0dp" />

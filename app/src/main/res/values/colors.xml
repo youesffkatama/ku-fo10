@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#060A10</color>
+    <color name="bg_elevated">#0C1420</color>
+    <color name="bar_bg">#0A1018</color>
+    <color name="card_bg">#0C1420</color>
+    <color name="card_bg2">#101A2A</color>
+    <color name="card_stroke">#1E3A5F</color>
+
+    <color name="accent_blue">#4A90D9</color>
+    <color name="accent_blue_bright">#6AB0F9</color>
+    <color name="accent_blue_dim">#804A90D9</color>
+    <color name="accent_gold">#D4AF37</color>
+    <color name="accent_gold_dim">#80D4AF37</color>
+    <color name="accent_green">#33B88A</color>
+    <color name="accent_green_dim">#8033B88A</color>
+
+    <color name="text_primary">#E8F1F8</color>
+    <color name="text_secondary">#90AAC0</color>
+    <color name="text_tertiary">#607890</color>
+    <color name="error_red">#E74C3C</color>
+    <color name="error_red_dim">#1AE74C3C</color>
+    <color name="success_green">#27AE60</color>
+    <color name="divider">#1E3A5F</color>
+
+    <color name="gradient_start">#060A10</color>
+    <color name="gradient_mid">#0C1A2E</color>
+    <color name="gradient_end">#122640</color>
+
+    <color name="card_chat_start">#1E3A5F</color>
+    <color name="card_chat_end">#142840</color>
+    <color name="card_bible_start">#0C2A20</color>
+    <color name="card_bible_end">#0A1E18</color>
+    <color name="card_story_start">#2A1520</color>
+    <color name="card_story_end">#1E1018</color>
+    <color name="card_coptic_start">#141E30</color>
+    <color name="card_coptic_end">#0C1420</color>
+
+    <color name="msg_user_bg">#1E3A5F</color>
+    <color name="msg_ai_bg">#101A2A</color>
+    <color name="msg_user_text">#E8F1F8</color>
+    <color name="msg_ai_text">#E8F1F8</color>
+
+    <color name="shimmer_base">#0C1420</color>
+    <color name="shimmer_highlight">#162030</color>
+
+    <color name="brand_dark">#0F2035</color>
+    <color name="brand_mid">#1A3A5C</color>
+    <color name="brand_light">#1E3A5F</color>
+
+    <color name="brand_gradient_start">#0F2035</color>
+    <color name="brand_gradient_end">#122640</color>
+
+    <color name="auth_btn">#1E3A5F</color>
+    <color name="auth_btn_pressed">#2A5080</color>
+    <color name="input_bg">#101A2A</color>
+    <color name="input_border">#1E3A5F</color>
+    <color name="input_focus">#4A90D9</color>
+
+    <color name="splash_bg">#060A10</color>
+    <color name="splash_cross">#4A90D9</color>
+</resources>
